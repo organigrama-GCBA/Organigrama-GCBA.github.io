@@ -1827,6 +1827,14 @@
               "tipo": "SS",
               "children": [
                 {
+                  "id": "DGAGA",
+                  "nombre": "Direcciones Adjuntas de Gestión Administrativa",
+                  "titular": "",
+                  "tipo": "OTRO",
+                  "dashed": true,
+                  "children": []
+                },
+                {
                   "id": "DGADCYP",
                   "nombre": "DG. Administrativa, Contable y Presupuesto",
                   "titular": "Emilse Carmen Filippo",
@@ -3356,14 +3364,6 @@
           "nombre": "DG. Discurso y Planificación Comunicacional",
           "titular": "Luis Daniel Malaspina",
           "tipo": "DG",
-          "children": []
-        },
-        {
-          "id": "DGAGA",
-          "nombre": "Direcciones Adjunta de Gestión Administrativa",
-          "titular": "",
-          "tipo": "OTRO",
-          "dashed": true,
           "children": []
         },
         {
