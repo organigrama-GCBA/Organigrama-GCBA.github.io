@@ -1437,7 +1437,7 @@
                 {
                   "id": "DGCOP",
                   "nombre": "DG. Conciliación Obligatoria Previa (DICOP)",
-                  "titular": "",
+                  "titular": "Sara Graciela Sosa",
                   "tipo": "DG",
                   "children": []
                 }
@@ -1513,14 +1513,14 @@
             {
               "id": "DGCPAG",
               "nombre": "DG. Comunicación, Protocolo y Agenda",
-              "titular": "",
+              "titular": "Florencia Magalí Domingo Sánchez",
               "tipo": "DG",
               "children": []
             },
             {
               "id": "DGCLEMJ",
               "nombre": "DG. Coordinación Legal",
-              "titular": "",
+              "titular": "Victoria Watson",
               "tipo": "DG",
               "children": []
             },
