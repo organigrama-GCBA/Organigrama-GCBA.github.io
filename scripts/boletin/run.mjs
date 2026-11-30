@@ -397,11 +397,26 @@ function aplicar(root, funciones, cambios) {
 // No se puede resolver leyendo el boletín del día, pero sí se puede dejar de
 // perder: se detecta el decreto, se avisa fuerte y se fuerza un PR aunque no
 // haya ningún cambio aplicable, para que quede algo que mirar.
+// Solo la parte dispositiva: lo que viene después de DECRETA. Antes se miraba
+// el decreto entero y el aviso saltaba con los CONSIDERANDOS, que son las
+// citas de antecedentes que todo decreto arrastra en su preámbulo:
+//   "Que mediante el Decreto 387/23 se aprobó la estructura orgánico funcional…"
+// Eso no anuncia nada, cita el decreto de 2023 que aprobó la estructura
+// vigente, y aparece en el preámbulo de casi cualquier decreto. Con eso se
+// abrieron tres PR seguidos avisando de cambios de estructura de 2023.
+function parteDispositiva(texto) {
+  const m = texto.match(/\bDECRETA\s*:?/);
+  return m ? texto.slice(m.index + m[0].length) : "";
+}
+// Y el verbo tiene que estar en forma RESOLUTIVA —"Modifícase", "Modificar",
+// "Apruébase"—, no en pasado —"se aprobó", "se modificó"—, que es justo como
+// hablan los considerandos. Esa sola distinción ya separa el anuncio de la
+// cita, aunque la cita se cuele en la parte dispositiva.
 const PATRONES_ESTRUCTURA = [
-  /estructura\s+organizativa/i,
-  /estructura\s+org[áa]nico[\s-]*funcional/i,
-  /apru[ée]ba(?:se|nse)?\s+la\s+estructura/i,
-  /modif[íi]ca(?:se|nse|r)?\s+(?:la\s+)?estructura/i,
+  /\bmodif[íi]ca(?:se|nse|r)\b[^.;]{0,90}\bestructura\s+(?:organizativa|org[áa]nico[\s-]*funcional)/i,
+  /\bapru[ée]ba(?:se|nse)?\b[^.;]{0,90}\bestructura\s+(?:organizativa|org[áa]nico[\s-]*funcional)/i,
+  /\baprobar\b[^.;]{0,90}\bestructura\s+(?:organizativa|org[áa]nico[\s-]*funcional)/i,
+  /\bsustit[úu]ye(?:se|nse)?\b[^.;]{0,90}\bestructura\s+(?:organizativa|org[áa]nico[\s-]*funcional)/i,
 ];
 // Número de norma más cercano hacia atrás, que es como aparece en el boletín.
 function normaCercana(texto, hasta) {
@@ -411,16 +426,36 @@ function normaCercana(texto, hasta) {
 function detectarEstructura(fecha, texto) {
   const avisos = [];
   const vistos = new Set();
-  for (const pat of PATRONES_ESTRUCTURA) {
-    for (const m of texto.matchAll(new RegExp(pat.source, "gi"))) {
-      const norma = normaCercana(texto, m.index);
-      if (vistos.has(norma)) continue;
-      vistos.add(norma);
-      const desde = Math.max(0, m.index - 160);
-      avisos.push({
-        fecha, norma,
-        cita: texto.slice(desde, m.index + 240).replace(/\s+/g, " ").trim(),
-      });
+  const anotar = (norma, donde, i) => {
+    if (vistos.has(norma)) return;
+    vistos.add(norma);
+    avisos.push({
+      fecha, norma,
+      cita: donde.slice(Math.max(0, i - 160), i + 240).replace(/\s+/g, " ").trim(),
+    });
+  };
+  // Se mira decreto por decreto: el número sale de SU encabezado, no del más
+  // cercano hacia atrás, que en los considerandos era el decreto citado y no
+  // el que se está leyendo. De ahí salían los avisos de "Decreto 387/23".
+  const cortes = [...texto.matchAll(/^\s*DECRETO\s*N?[.°º]*\s*(\d{1,4})\s*[-/]\s*(\d{2,4})/gim)];
+  for (let k = 0; k < cortes.length; k++) {
+    const c = cortes[k];
+    const bloque = texto.slice(c.index, k + 1 < cortes.length ? cortes[k + 1].index : texto.length);
+    const disp = parteDispositiva(bloque);
+    if (!disp) continue;
+    for (const pat of PATRONES_ESTRUCTURA) {
+      const m = disp.match(pat);
+      if (m) { anotar(`Decreto ${c[1]}/${c[2]}`, disp, m.index); break; }
+    }
+  }
+  // Si el boletín cambia el formato y no se reconoce ningún encabezado, mejor
+  // avisar de más que quedarse ciego: se busca en todo el texto y el número
+  // se saca como se pueda.
+  if (!cortes.length) {
+    for (const pat of PATRONES_ESTRUCTURA) {
+      for (const m of texto.matchAll(new RegExp(pat.source, "gi"))) {
+        anotar(normaCercana(texto, m.index), texto, m.index);
+      }
     }
   }
   return avisos;
