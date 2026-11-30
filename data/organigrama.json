@@ -1756,16 +1756,7 @@
                   "nombre": "DG. Salud Mental",
                   "titular": "Sergio José Luis Giordano",
                   "tipo": "DG",
-                  "children": [
-                    {
-                      "id": "UPEFIAA",
-                      "nombre": "(UPE) Fortalecimiento Institucional para el Abordaje de Adicciones",
-                      "titular": "",
-                      "tipo": "ORG",
-                      "dashed": true,
-                      "children": []
-                    }
-                  ]
+                  "children": []
                 },
                 {
                   "id": "EAIT",
@@ -1818,6 +1809,14 @@
                   "titular": "Florencia Ayelén Quiroga",
                   "tipo": "DG",
                   "children": []
+                },
+                {
+                  "id": "UREDO",
+                  "nombre": "Unidad Red de Odontología",
+                  "titular": "",
+                  "tipo": "ORG",
+                  "children": [],
+                  "dashed": true
                 }
               ]
             },
