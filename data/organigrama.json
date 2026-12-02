@@ -727,7 +727,7 @@
         {
           "id": "MEPHUGC",
           "nombre": "Ministerio de Espacio Público e Higiene Urbana",
-          "titular": "Ignacio Miguel Baistrocchi",
+          "titular": "",
           "tipo": "MIN",
           "children": [
             {
@@ -3311,7 +3311,7 @@
     {
       "id": "URFVI",
       "nombre": "Unidad Relaciones Federales y Vinculación Interjurisdiccional",
-      "titular": "Cesar Ángel Torres",
+      "titular": "",
       "tipo": "ORG",
       "dashed": true,
       "children": [
