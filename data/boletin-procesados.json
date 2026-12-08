@@ -523,5 +523,11 @@
   "estado": "leido",
   "cambios": 0,
   "visto": "2026-12-05"
+ },
+ "2026-12-07": {
+  "estado": "error",
+  "intentos": 1,
+  "status": 0,
+  "visto": "2026-12-08"
  }
 }
