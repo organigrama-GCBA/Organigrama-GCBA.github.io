@@ -526,8 +526,14 @@
  },
  "2026-12-07": {
   "estado": "error",
+  "intentos": 2,
+  "status": 0,
+  "visto": "2026-12-09"
+ },
+ "2026-12-08": {
+  "estado": "error",
   "intentos": 1,
   "status": 0,
-  "visto": "2026-12-08"
+  "visto": "2026-12-09"
  }
 }
