@@ -44,15 +44,19 @@ function descendientes(id) {
 }
 
 // ── Hojas ──────────────────────────────────────────────────────────────
-// Las hojas son las 32 del organigrama oficial, en su mismo orden:
+// Las hojas salen del organigrama oficial, en su mismo orden:
 // docs/Organigrama_GCBA_2026.pdf, una página por jurisdicción y por organismo
 // fuera de nivel con estructura propia. Se fija la lista en vez de deducirla
 // con un umbral para que el impreso tenga exactamente las mismas páginas que
 // el modelo.
+// Eran 32. El Decreto 432/26 disuelve el Ministerio de Espacio Público e
+// Higiene Urbana y reparte sus áreas entre la Secretaría de Gobierno y Vínculo
+// Ciudadano y la Jefatura, así que su hoja ya no existe y quedan 31. El PDF de
+// referencia es anterior al decreto: tiene esa página de más.
 const hojas = [
   "JG", "PG", "CDNNYA", "SGCBA", "URFVI", "VJG", "APRA", "COPIDIS", "UPEEI",
   "MJGGC", "ASINF", "IDECBA", "MHFGC", "AGIP", "MJGC", "AGC", "MSEGC", "MSGC",
-  "EAIT", "MEDGC", "MDECGC", "ENTUR", "MCGC", "MDHYHGC", "MEPHUGC", "MMIGC",
+  "EAIT", "MEDGC", "MDECGC", "ENTUR", "MCGC", "MDHYHGC", "MMIGC",
   "SECGE", "SECLYT", "SECCO", "SECAE", "SECGVC", "SECME",
 ];
 const faltantes = hojas.filter((id) => !nodos.has(id));
