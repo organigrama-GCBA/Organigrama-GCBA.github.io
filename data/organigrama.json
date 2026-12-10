@@ -725,138 +725,6 @@
           ]
         },
         {
-          "id": "MEPHUGC",
-          "nombre": "Ministerio de Espacio Público e Higiene Urbana",
-          "titular": "",
-          "tipo": "MIN",
-          "children": [
-            {
-              "id": "DGTALMEPHU",
-              "nombre": "DG. Técnica, Administrativa y Legal",
-              "titular": "María Eugenia Torossian",
-              "tipo": "DG",
-              "children": []
-            },
-            {
-              "id": "UAIMEPHU",
-              "nombre": "Unidad de Auditoría Interna MEPHU",
-              "titular": "Diego Maximiliano Cuesta",
-              "tipo": "ORG",
-              "dashed": true,
-              "children": []
-            },
-            {
-              "id": "DGMYS",
-              "nombre": "DG. Monitoreo y Sistemas",
-              "titular": "Facundo Agustín Calvi",
-              "tipo": "DG",
-              "children": []
-            },
-            {
-              "id": "SECMU",
-              "nombre": "Secretaría de Mantenimiento Urbano",
-              "titular": "Juan Ignacio Salari",
-              "tipo": "SEC",
-              "children": [
-                {
-                  "id": "SSMAN",
-                  "nombre": "SS. Mantenimiento",
-                  "titular": "Gaston Celerier",
-                  "tipo": "SS",
-                  "children": [
-                    {
-                      "id": "DGOVP",
-                      "nombre": "DG. Obras en Vías Peatonales",
-                      "titular": "María Mercedes Ferrari",
-                      "tipo": "DG",
-                      "children": []
-                    },
-                    {
-                      "id": "EMUI",
-                      "nombre": "Ente de Mantenimiento Urbano Integral (E.M.U.I) Ley N° 473",
-                      "titular": "Joel Franco Iacarini",
-                      "tipo": "ORG",
-                      "dashed": true,
-                      "children": []
-                    },
-                    {
-                      "id": "DGALUM",
-                      "nombre": "DG. Alumbrado",
-                      "titular": "Magdalena Aybar Perlender",
-                      "tipo": "DG",
-                      "children": []
-                    },
-                    {
-                      "id": "DGSPLU",
-                      "nombre": "DG. Sistema Pluvial",
-                      "titular": "Gimena Natalia De Franco",
-                      "tipo": "DG",
-                      "children": []
-                    }
-                  ]
-                },
-                {
-                  "id": "DGPCIURB",
-                  "nombre": "DG. Planificación y Coordinación de Intervenciones Urbanas",
-                  "titular": "Karina Patricia Soto",
-                  "tipo": "DG",
-                  "children": []
-                },
-                {
-                  "id": "SSPURB",
-                  "nombre": "SS. Paisaje Urbano",
-                  "titular": "Juan Pablo Vacas",
-                  "tipo": "SS",
-                  "children": [
-                    {
-                      "id": "DGCDPU",
-                      "nombre": "DG. Conservación del Paisaje Urbano",
-                      "titular": "Josefina Bruno",
-                      "tipo": "DG",
-                      "children": []
-                    },
-                    {
-                      "id": "DGPF",
-                      "nombre": "DG. Permisos y Ferias",
-                      "titular": "Agustina Ramos Mejía",
-                      "tipo": "DG",
-                      "children": []
-                    },
-                    {
-                      "id": "DGRU",
-                      "nombre": "DG. Regeneración Urbana",
-                      "titular": "Cecilia María Segal",
-                      "tipo": "DG",
-                      "children": []
-                    },
-                    {
-                      "id": "DGPCDAD",
-                      "nombre": "DG. Parque de la Ciudad",
-                      "titular": "Sebastián Marcelo Galindo",
-                      "tipo": "DG",
-                      "children": []
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "id": "DGCGEST",
-              "nombre": "DG. Control de Gestión",
-              "titular": "Antonella Fiorella Pagano",
-              "tipo": "DG",
-              "children": []
-            },
-            {
-              "id": "DGCOMUNIC",
-              "nombre": "DG. Comunicación",
-              "titular": "Javier Mayorca",
-              "tipo": "DG",
-              "children": []
-            }
-          ]
-        },
-        {
           "id": "MHFGC",
           "nombre": "Ministerio de Hacienda y Finanzas",
           "titular": "Gustavo Arengo Piragine",
@@ -2637,6 +2505,13 @@
                   "titular": "Mariano Javier Carmona",
                   "tipo": "DG",
                   "children": []
+                },
+                {
+                  "id": "DGPF",
+                  "nombre": "DG. Permisos y Ferias",
+                  "titular": "Agustina Ramos Mejía",
+                  "tipo": "DG",
+                  "children": []
                 }
               ]
             }
@@ -3799,6 +3674,79 @@
                   "children": []
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "SSPURB",
+          "nombre": "SS. Paisaje Urbano",
+          "titular": "Juan Pablo Vacas",
+          "tipo": "SS",
+          "children": [
+            {
+              "id": "DGRU",
+              "nombre": "DG. Regeneración Urbana",
+              "titular": "Cecilia María Segal",
+              "tipo": "DG",
+              "children": []
+            },
+            {
+              "id": "DGCDPU",
+              "nombre": "DG. Conservación del Paisaje Urbano",
+              "titular": "Josefina Bruno",
+              "tipo": "DG",
+              "children": []
+            },
+            {
+              "id": "DGPCDAD",
+              "nombre": "DG. Parque de la Ciudad",
+              "titular": "Sebastián Marcelo Galindo",
+              "tipo": "DG",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "SSMAN",
+          "nombre": "SS. Mantenimiento",
+          "titular": "Gaston Celerier",
+          "tipo": "SS",
+          "children": [
+            {
+              "id": "EMUI",
+              "nombre": "Ente de Mantenimiento Urbano Integral (E.M.U.I) Ley N° 473",
+              "titular": "Joel Franco Iacarini",
+              "tipo": "ORG",
+              "dashed": true,
+              "children": []
+            },
+            {
+              "id": "DGOVP",
+              "nombre": "DG. Obras en Vías Peatonales",
+              "titular": "María Mercedes Ferrari",
+              "tipo": "DG",
+              "children": []
+            },
+            {
+              "id": "DGALUM",
+              "nombre": "DG. Alumbrado",
+              "titular": "Magdalena Aybar Perlender",
+              "tipo": "DG",
+              "children": []
+            },
+            {
+              "id": "DGSPLU",
+              "nombre": "DG. Sistema Pluvial",
+              "titular": "Gimena Natalia De Franco",
+              "tipo": "DG",
+              "children": []
+            },
+            {
+              "id": "DGPCIURB",
+              "nombre": "DG. Planificación y Coordinación de Intervenciones Urbanas",
+              "titular": "Karina Patricia Soto",
+              "tipo": "DG",
+              "children": []
             }
           ]
         }
