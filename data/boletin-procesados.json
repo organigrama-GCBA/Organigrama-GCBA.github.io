@@ -547,9 +547,18 @@
   "visto": "2026-12-11"
  },
  "2026-12-11": {
-  "estado": "error",
-  "intentos": 1,
-  "status": 0,
-  "visto": "2026-12-12"
+  "estado": "leido",
+  "cambios": 0,
+  "visto": "2026-12-15"
+ },
+ "2026-12-14": {
+  "estado": "leido",
+  "cambios": 0,
+  "visto": "2026-12-15"
+ },
+ "2026-12-15": {
+  "estado": "leido",
+  "cambios": 0,
+  "visto": "2026-12-15"
  }
 }
