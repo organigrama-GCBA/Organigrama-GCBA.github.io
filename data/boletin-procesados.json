@@ -590,5 +590,11 @@
   "estado": "leido",
   "cambios": 0,
   "visto": "2026-12-23"
+ },
+ "2026-12-24": {
+  "estado": "sin-edicion",
+  "intentos": 1,
+  "status": 404,
+  "visto": "2026-12-24"
  }
 }
