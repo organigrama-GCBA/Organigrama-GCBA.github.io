@@ -593,8 +593,14 @@
  },
  "2026-12-24": {
   "estado": "sin-edicion",
+  "intentos": 2,
+  "status": 404,
+  "visto": "2026-12-25"
+ },
+ "2026-12-25": {
+  "estado": "sin-edicion",
   "intentos": 1,
   "status": 404,
-  "visto": "2026-12-24"
+  "visto": "2026-12-25"
  }
 }
