@@ -1948,14 +1948,14 @@
                     {
                       "id": "JCBCDAD",
                       "nombre": "Jefatura del Cuerpo de Bomberos de la Ciudad",
-                      "titular": "Juan Carlos Moriconi",
+                      "titular": "",
                       "tipo": "ORG",
                       "dashed": true,
                       "children": [
                         {
                           "id": "SJCBCDAD",
                           "nombre": "Subjefatura del Cuerpo de Bomberos de la Ciudad",
-                          "titular": "Roberto Ángel Parente",
+                          "titular": "Néstor Daniel Degregorio",
                           "tipo": "ORG",
                           "children": []
                         }
