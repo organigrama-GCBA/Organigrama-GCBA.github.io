@@ -620,8 +620,14 @@
  },
  "2026-12-31": {
   "estado": "sin-edicion",
+  "intentos": 2,
+  "status": 404,
+  "visto": "2027-01-01"
+ },
+ "2027-01-01": {
+  "estado": "sin-edicion",
   "intentos": 1,
   "status": 404,
-  "visto": "2026-12-31"
+  "visto": "2027-01-01"
  }
 }
